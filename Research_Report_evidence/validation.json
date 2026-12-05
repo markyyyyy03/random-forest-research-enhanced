@@ -1,0 +1,109 @@
+{
+  "analyses": 12,
+  "models": {
+    "completed": 12
+  },
+  "consistency": {
+    "completed": 12
+  },
+  "shap": {
+    "completed": 12
+  },
+  "benchmark_status": "completed",
+  "benchmark_cells": {
+    "completed": 82,
+    "skipped": 2
+  },
+  "shap_ablation": {
+    "completed": 12
+  },
+  "paired_contrasts": 48,
+  "original_source_files_changed": [],
+  "copied_inputs_changed": [],
+  "environment_python": "3.15.2",
+  "ram_bytes_current": 16438312960,
+  "benchmark_skips": [
+    {
+      "dataset": "responses_english (1).xlsx",
+      "target": "S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",
+      "fraction": 0.25,
+      "reason": "Training subset lacks two original rows per class for SMOTE-family fitting"
+    },
+    {
+      "dataset": "responses_english (1).xlsx",
+      "target": "S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",
+      "fraction": 0.5,
+      "reason": "Training subset lacks two original rows per class for SMOTE-family fitting"
+    }
+  ],
+  "roc_auc": [
+    {
+      "dataset": "Data Privacy form.xlsx",
+      "target": "2. How concerned are you about your privacy online?",
+      "auc": 0.6103844120044556
+    },
+    {
+      "dataset": "responses_english (1).xlsx",
+      "target": "S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",
+      "auc": 0.6212367665006632
+    },
+    {
+      "dataset": "synthetic_dataset_01.xlsx",
+      "target": "Trade_Off_Acceptance",
+      "auc": 0.687893032893033
+    },
+    {
+      "dataset": "synthetic_dataset_02.xlsx",
+      "target": "Trade_Off_Acceptance",
+      "auc": 0.5705516980347202
+    },
+    {
+      "dataset": "synthetic_dataset_03.xlsx",
+      "target": "Trade_Off_Acceptance",
+      "auc": 0.6355296981666724
+    },
+    {
+      "dataset": "synthetic_dataset_04.xlsx",
+      "target": "Trade_Off_Acceptance",
+      "auc": 0.6137461118095118
+    },
+    {
+      "dataset": "Data Privacy form.xlsx",
+      "target": "11.  Have you ever experienced a data breach or identity theft?",
+      "auc": 0.5385273606297865
+    },
+    {
+      "dataset": "responses_english (1).xlsx",
+      "target": "S2Q16) Have you ever been a victim of online scams or had any of your accounts hacked through purely digital means? (This does not take into account access due to theft of electronic devices and physical intrusions.)",
+      "auc": 0.44499999999999995
+    },
+    {
+      "dataset": "synthetic_dataset_01.xlsx",
+      "target": "edu_incident_past_12_months",
+      "auc": 0.44883040935672514
+    },
+    {
+      "dataset": "synthetic_dataset_02.xlsx",
+      "target": "edu_incident_past_12_months",
+      "auc": 0.4658333333333334
+    },
+    {
+      "dataset": "synthetic_dataset_03.xlsx",
+      "target": "edu_incident_past_12_months",
+      "auc": 0.5728383458646616
+    },
+    {
+      "dataset": "synthetic_dataset_04.xlsx",
+      "target": "edu_incident_past_12_months",
+      "auc": 0.5532919254658384
+    }
+  ],
+  "automated_tests_passed": 55,
+  "browser_script_errors": 0,
+  "broken_report_images": 0,
+  "mobile_horizontal_overflow": false,
+  "exported_research_svg": 48,
+  "exported_shap_png": 49,
+  "benchmark_png": 24,
+  "original_run_main_hash_matches_archive": true
+}

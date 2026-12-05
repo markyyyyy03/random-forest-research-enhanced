@@ -1,0 +1,183 @@
+{
+  "package": "Random Forest enhanced six-dataset system",
+  "datasets": [
+    "Data Privacy form.xlsx",
+    "responses_english (1).xlsx",
+    "synthetic_dataset_01.xlsx",
+    "synthetic_dataset_02.xlsx",
+    "synthetic_dataset_03.xlsx",
+    "synthetic_dataset_04.xlsx"
+  ],
+  "dataset_count": 6,
+  "public_datasets": 2,
+  "synthetic_datasets": 4,
+  "model_settings": {
+    "model": "RandomForestClassifier",
+    "hyperparameter_search": true,
+    "selection_scope": "Inner stratified CV within each outer training split only",
+    "candidate_count": 8,
+    "objective": "0.5 * accuracy + 0.5 * macro_f1",
+    "forest_seed": 42,
+    "balancing": "Training-selected SMOTE family or no resampling; optional RF class weights",
+    "fixed_mode": "--fixed-model: 200 trees, maximum depth 10, categorical-aware SMOTE"
+  },
+  "expected_analyses": 12,
+  "expected_fitted_forests": 1020,
+  "expected_shap_graphs": 49,
+  "files": [
+    {
+      "path": "data/Data Privacy form.xlsx",
+      "bytes": 86267,
+      "sha256": "2c09442d219d543e9794a323d82eb3ba96cfaaf5047b927eed10c530fdda79de"
+    },
+    {
+      "path": "data/responses_english (1).xlsx",
+      "bytes": 65061,
+      "sha256": "72eb82df6b3ca99e66e5e25fc54e842cacea33508dff9d0d87277b6150c66dfb"
+    },
+    {
+      "path": "data/synthetic_dataset_01.xlsx",
+      "bytes": 181949,
+      "sha256": "c050ad2e0d05a9e4fb3630e8077d09b0464a9d54c3d5b2d98c41616cc38014bf"
+    },
+    {
+      "path": "data/synthetic_dataset_02.xlsx",
+      "bytes": 181818,
+      "sha256": "6aebcffe703e7345d7f21ff033318cb97d4ae470db210d34740bf679397fef0c"
+    },
+    {
+      "path": "data/synthetic_dataset_03.xlsx",
+      "bytes": 182310,
+      "sha256": "888538420490f060d68b0f0c864f2635f7396f1a98590c556ed9c5cb9c456243"
+    },
+    {
+      "path": "data/synthetic_dataset_04.xlsx",
+      "bytes": 182666,
+      "sha256": "c2464332b061c23e691e7c8c5bdf7321e20ac15ca4cbbb49f422ca3fc9f7912d"
+    },
+    {
+      "path": "example_report.html",
+      "bytes": 16078151,
+      "sha256": "3d05f199ee3ffdb911f470097373f176bf87c178dd5ce262b6e139edfa039859"
+    },
+    {
+      "path": "random_forest_smote_shap_security_recall_advanced.py",
+      "bytes": 195771,
+      "sha256": "36d28a92b7f418e36717cf32449a4973dfeeccceb7697fbf196d03560a8022ab"
+    },
+    {
+      "path": "README.txt",
+      "bytes": 10730,
+      "sha256": "a415e8b1b95f0954e05906ee1fdb94921215e3bb84abcc6f35ccfbcc5df05ffc"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 252,
+      "sha256": "200575fa690e951b1a2fab18d629822f019882387e11846003fbfa240ea5f626"
+    },
+    {
+      "path": "run_windows.cmd",
+      "bytes": 2251,
+      "sha256": "b34fe6bc59da91e434dc9448ae3f77fbfce46e0f10df3b8b61a53edf9cd2010b"
+    },
+    {
+      "path": "setup_windows.cmd",
+      "bytes": 4387,
+      "sha256": "c576c686adb7d3a9bd39692f755e384e65511e0341282ddc3981e1635b91a00e"
+    },
+    {
+      "path": "SYNTHETIC_DATA_NOTES.txt",
+      "bytes": 10226,
+      "sha256": "5ef1af7bbd1b2bf065df7273dec035991ae12111404271d40a750aee5ac97ee8"
+    },
+    {
+      "path": "model_comparison.py",
+      "bytes": 16254,
+      "sha256": "af7a35e3619ca7c480eef4e9146fbfba0eed622a1572df217da70afe522c9ce8"
+    },
+    {
+      "path": "model_comparison_report.py",
+      "bytes": 25065,
+      "sha256": "6434a3f9bc4967bc599071386a43e88d12fb70c9f406bab3a9bb1c74665c8e50"
+    },
+    {
+      "path": "model_comparison_reference.json",
+      "bytes": 68508,
+      "sha256": "afaad6a622adcfd8a031295adbcaf8d3fe0b9b3dde10fe6af4b13db2e9b0eadf"
+    },
+    {
+      "path": "rf_optimization.py",
+      "bytes": 8318,
+      "sha256": "d9c32053667ecdb6c834c42beb4d67c8f51eec70b61983f796072b3d9d0755ce"
+    },
+    {
+      "path": "rf_optimization_report.py",
+      "bytes": 33851,
+      "sha256": "c50bb9848fd43e965d54dcd91f19e51840b2c619207ed379755af481d518d5c9"
+    },
+    {
+      "path": "fixed_model_reference.json",
+      "bytes": 2512760,
+      "sha256": "546e5002cb9df350b7d6802e5e458e790ae25d9851033481335dacf91cf6f2e6"
+    },
+    {
+      "path": "test_rf_optimization.py",
+      "bytes": 7063,
+      "sha256": "b1b8cb6774abd2d4a9005a1548541b86bb76f40510554f3ffed26178b77478ed"
+    },
+    {
+      "path": "test_training_integration.py",
+      "bytes": 9108,
+      "sha256": "f0c1356344c4c896964dea5197dc063cbfd2cc203e58e1f6f1debc37e9c81368"
+    },
+    {
+      "path": "test_comparison_optimization.py",
+      "bytes": 6968,
+      "sha256": "dbd8b4b8c767a8701507eb5575eab7a37dd0ef6769617764f2c1cc4dea6cc284"
+    },
+    {
+      "path": "test_model_comparison.py",
+      "bytes": 8106,
+      "sha256": "b012abb8862d482a46c66e157a790d45eaca16bef0b8dae92934aa4f26e7fa5e"
+    }
+  ],
+  "report_presentation": {
+    "dashboard": true,
+    "light_dark_theme": true,
+    "academic_view_and_print": true,
+    "offline": true,
+    "example_origin": "Fresh optimized execution with 49 newly generated SHAP plots",
+    "table_search_filters": true,
+    "filtered_csv_downloads": true,
+    "analysis_comparison": true,
+    "terminal_report_link_only": true,
+    "optional_visual_effects": true,
+    "reduced_motion": true,
+    "shap_zoom_pan_dialog": true,
+    "model_comparison": true,
+    "optimization_results": true,
+    "model_comparison_bar_graphs": true
+  },
+  "model_comparison": {
+    "baseline": "Random Forest + SHAP, without SMOTE",
+    "baseline_snapshot": "model_comparison_reference.json",
+    "baseline_report_sha256": "da7d1a671d25bcdb146ecd2da8866b060bdb970d7fa54ea23e902fd5a6e14899",
+    "example_verified_main_split_pairs": 6,
+    "example_incident_tasks_without_baseline": 6,
+    "example_origin": "Presentation update using recorded results; no model refitting",
+    "repeated_split_scope": "Matching declared seeds; baseline repeated-split row audits unavailable",
+    "csv_export": true,
+    "academic_print_table": true
+  },
+  "expected_final_evaluation_forests": 60,
+  "expected_inner_search_forests": 960,
+  "optimization": {
+    "mode": "training_only_cv",
+    "baseline_snapshot": "fixed_model_reference.json",
+    "baseline_sha256": "c28bb7f5660f04965719514de088e352a49fd05820c2ec8b6d022fb99ef9671f",
+    "searches": 40,
+    "skipped_tasks": "Four independent simulated incident tasks retain fixed software-test settings",
+    "all_outer_splits_verified": true,
+    "tests": 37
+  }
+}

@@ -1,0 +1,37 @@
+RESEARCH COPY VALIDATION
+
+All 12 model analyses, repeated-split evaluations and SHAP stages completed.
+All 12 have confusion heatmaps, class reports, probability-based ROC-AUC,
+before/after training class counts, preprocessing audits and global SHAP.
+55 automated checks passed, including leakage, class-order alignment,
+paired row integrity, undefined metrics and partial experiment failures.
+Desktop and mobile report navigation checked: no script errors, broken
+populated images or horizontal page overflow at 390px viewport width.
+
+84 research benchmark cells were attempted: 82 completed, 2 skipped.
+The English knowledge outcome had insufficient per-class support at 25%
+and 50% original-training size for SMOTE. The partial size plot and reasons
+remain visible. All 12 SHAP on/off checks retained identical predictions
+and probabilities. 48 paired component contrasts are recorded.
+Macro-F1 contrast directions: {'increase': 22, 'decrease': 20, 'unchanged': 6}. These are separate task
+and condition comparisons, not independent evidence of a general effect.
+One repeat per task/condition is a descriptive pilot; no significance or
+general speedup claim is made.
+
+Exports: 48 research SVG figures, 49 SHAP PNG figures, 24 benchmark PNG
+figures, CSV tables and complete JSON audits. Use paper_figures/INDEX.html.
+All six input workbooks and original source files match saved hashes.
+
+Current execution: Python 3.15.2; OS-visible memory 15.31 GiB. This is
+different from physically installed memory. Reported historical RAM32GB
+versus earlier screenshot approximately16GB remains unresolved. Current
+environment checks do not verify the historical thesis run environment.
+All 22,000 added simulated questionnaire response fields were reconstructed
+and matched. Complete legacy source-data regeneration remains unavailable.
+
+provenance/main_run_source.py.txt preserves the main code used in the run.
+The shipped main adds correct failure signaling for partial requested
+benchmarks; fitted-model behavior is unchanged. Source fingerprints are
+preserved with the run and package manifest.
+
+No thesis DOCX was available, so the paper itself has not been edited.

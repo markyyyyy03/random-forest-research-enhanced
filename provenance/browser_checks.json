@@ -1,0 +1,129 @@
+{
+  "errors": [],
+  "panels": {
+    "evidence": {
+      "visible": true,
+      "svg": 48,
+      "images": 0,
+      "articles": 12,
+      "text": "Research visual evidence\n\nEvery analysis below uses its own fitted model and unresampled held-out test rows. Precision measures TP/(TP+FP); true-negative behavior is shown separately as specificity TN/(TN+FP). For multiclass tasks, TP, FP, FN and TN "
+    },
+    "benchmarks": {
+      "visible": true,
+      "svg": 0,
+      "images": 24,
+      "articles": 0,
+      "text": "Controlled component ablation and finite-data scaling\n\nThese are newly executed paired experiments. Every task has its own target and unchanged held-out source rows; scores from different targets are not pooled. Both positive and negative changes are"
+    },
+    "environment": {
+      "visible": true,
+      "svg": 0,
+      "images": 0,
+      "articles": 0,
+      "text": "Research context and execution environment\n\nEvidence boundary. Environment collected at 2026-12-05T09:02:52.605971+00:00 UTC. This describes the calling process at collection time. It supports this new execution only when captured and saved with its "
+    }
+  },
+  "visualAnalyses": [
+    {
+      "heading": "Analysis 1: Data Privacy form.xlsx — 2. How concerned are you about your privacy online?",
+      "svg": 4,
+      "hasROC": true,
+      "hasConfusion": true,
+      "hasClassReport": true,
+      "hasSHAP": true
+    },
+    {
+      "heading": "Analysis 2: responses_english (1).xlsx — S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",
+      "svg": 4,
+      "hasROC": true,
+      "hasConfusion": true,
+      "hasClassReport": true,
+      "hasSHAP": true
+    },
+    {
+      "heading": "Analysis 3: synthetic_dataset_01.xlsx — Trade_Off_Acceptance",
+      "svg": 4,
+      "hasROC": true,
+      "hasConfusion": true,
+      "hasClassReport": true,
+      "hasSHAP": true
+    },
+    {
+      "heading": "Analysis 4: synthetic_dataset_02.xlsx — Trade_Off_Acceptance",
+      "svg": 4,
+      "hasROC": true,
+      "hasConfusion": true,
+      "hasClassReport": true,
+      "hasSHAP": true
+    },
+    {
+      "heading": "Analysis 5: synthetic_dataset_03.xlsx — Trade_Off_Acceptance",
+      "svg": 4,
+      "hasROC": true,
+      "hasConfusion": true,
+      "hasClassReport": true,
+      "hasSHAP": true
+    },
+    {
+      "heading": "Analysis 6: synthetic_dataset_04.xlsx — Trade_Off_Acceptance",
+      "svg": 4,
+      "hasROC": true,
+      "hasConfusion": true,
+      "hasClassReport": true,
+      "hasSHAP": true
+    },
+    {
+      "heading": "Analysis 7: Data Privacy form.xlsx — 11. Have you ever experienced a data breach or identity theft?",
+      "svg": 4,
+      "hasROC": true,
+      "hasConfusion": true,
+      "hasClassReport": true,
+      "hasSHAP": true
+    },
+    {
+      "heading": "Analysis 8: responses_english (1).xlsx — S2Q16) Have you ever been a victim of online scams or had any of your accounts hacked through purely digital means? (This does not take into account access due to theft of electronic devices and physical intrusions.)",
+      "svg": 4,
+      "hasROC": true,
+      "hasConfusion": true,
+      "hasClassReport": true,
+      "hasSHAP": true
+    },
+    {
+      "heading": "Analysis 9: synthetic_dataset_01.xlsx — edu_incident_past_12_months",
+      "svg": 4,
+      "hasROC": true,
+      "hasConfusion": true,
+      "hasClassReport": true,
+      "hasSHAP": true
+    },
+    {
+      "heading": "Analysis 10: synthetic_dataset_02.xlsx — edu_incident_past_12_months",
+      "svg": 4,
+      "hasROC": true,
+      "hasConfusion": true,
+      "hasClassReport": true,
+      "hasSHAP": true
+    },
+    {
+      "heading": "Analysis 11: synthetic_dataset_03.xlsx — edu_incident_past_12_months",
+      "svg": 4,
+      "hasROC": true,
+      "hasConfusion": true,
+      "hasClassReport": true,
+      "hasSHAP": true
+    },
+    {
+      "heading": "Analysis 12: synthetic_dataset_04.xlsx — edu_incident_past_12_months",
+      "svg": 4,
+      "hasROC": true,
+      "hasConfusion": true,
+      "hasClassReport": true,
+      "hasSHAP": true
+    }
+  ],
+  "brokenImages": 0,
+  "mobile": {
+    "viewport": 390,
+    "page": 390
+  }
+}

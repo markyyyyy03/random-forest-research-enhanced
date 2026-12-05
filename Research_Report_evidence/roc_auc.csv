@@ -1,0 +1,13 @@
+﻿analysis,dataset,target,simulated_incident,mode,positive_class,binary_auc,macro_ovr_auc,weighted_ovr_auc,aggregate_reason
+1,Data Privacy form.xlsx,2. How concerned are you about your privacy online?,False,Multiclass one-vs-rest,,,0.6103844120044556,0.6109935200073382,
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,Multiclass one-vs-rest,,,0.6212367665006632,0.5986606799013419,
+3,synthetic_dataset_01.xlsx,Trade_Off_Acceptance,False,Multiclass one-vs-rest,,,0.687893032893033,0.6639643036701861,
+4,synthetic_dataset_02.xlsx,Trade_Off_Acceptance,False,Multiclass one-vs-rest,,,0.5705516980347202,0.5646306702995507,
+5,synthetic_dataset_03.xlsx,Trade_Off_Acceptance,False,Multiclass one-vs-rest,,,0.6355296981666724,0.6243403495914256,
+6,synthetic_dataset_04.xlsx,Trade_Off_Acceptance,False,Multiclass one-vs-rest,,,0.6137461118095118,0.6067186451995025,
+7,Data Privacy form.xlsx,11.  Have you ever experienced a data breach or identity theft?,False,Binary,Reported incident,0.5385273606297865,0.5385273606297865,0.5385273606297865,
+8,responses_english (1).xlsx,S2Q16) Have you ever been a victim of online scams or had any of your accounts hacked through purely digital means? (This does not take into account access due to theft of electronic devices and physical intrusions.),False,Binary,Reported incident,0.44499999999999995,0.44499999999999995,0.44499999999999995,
+9,synthetic_dataset_01.xlsx,edu_incident_past_12_months,True,Binary,Reported incident,0.44883040935672514,0.44883040935672514,0.44883040935672514,
+10,synthetic_dataset_02.xlsx,edu_incident_past_12_months,True,Binary,Reported incident,0.4658333333333334,0.4658333333333334,0.4658333333333333,
+11,synthetic_dataset_03.xlsx,edu_incident_past_12_months,True,Binary,Reported incident,0.5728383458646616,0.5728383458646616,0.5728383458646616,
+12,synthetic_dataset_04.xlsx,edu_incident_past_12_months,True,Binary,Reported incident,0.5532919254658384,0.5532919254658384,0.5532919254658385,

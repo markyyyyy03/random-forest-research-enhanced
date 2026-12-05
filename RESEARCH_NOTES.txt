@@ -1,0 +1,103 @@
+RESEARCH CONTEXT AND EVIDENCE NOTES
+
+This package adds an auditable context section for NEW executions. It does not
+verify the machine or interpreter used for earlier thesis results. Preserve the
+environment object with each run. Do not recapture a new host during a layout
+refresh and label that host as the source of recorded historical measurements.
+
+Environment collection
+- research_context.capture_environment() records UTC collection time,
+  sys.executable, sys.version, interpreter architecture and virtual-environment
+  status, platform information, installed distribution versions, available
+  psutil measurements and read-only Windows CIM hardware facts.
+- CIM uses no serial numbers or personal account information and has a bounded
+  timeout. Missing queries leave fields unavailable. Installed RAM, OS-visible
+  memory and an OS-reported clock are distinct measurements. Disk interface
+  labels do not verify PCIe generation. No worker-configuration row is included
+  in the paper-facing context tables.
+- The prior discussion reported an Acer Nitro ANV15-41, Ryzen 5 6600H, RTX3050,
+  1 TB NVMe PCIe4 SSD and 32 GB RAM; the earlier screenshot was described as
+  approximately 16 GB. RAM installed for the historical experiments is unresolved.
+- The inspected Downloads project's interpreter was directly checked as Python
+  3.15.2 during package preparation, and its pyvenv.cfg records that version. Its
+  README and requirements header state optimized-workflow testing with Python
+  3.12.14. This does not identify the interpreter used for older results. The
+  collector reports the actual interpreter of each new calling process.
+- Source hashes are captured for selected context, program and method files.
+  Individual result records retain input-file SHA256 values in the main report.
+
+API
+  environment = capture_environment()
+  html_section = render_context(environment, results, benchmarks=None)
+results may be a list or a payload with a datasets/results list. HTML values are
+escaped. The module does not fit models or change inputs. Optional benchmarks
+provide contextual evidence; their actual measured tables are rendered by the
+benchmark/report workflow, not inferred here.
+
+Synthetic provenance verified against delivered notes AND workbook Method sheets
+1. Source-derived replicas use NumPy default_rng seeds 2026112001, 2026112002,
+   2026112003 and 2026112004. Each replica has 500 rows: DP167, INDIA167,
+   ENGLISH166. This balanced allocation is designed, not an observed population
+   mixture. Cleaned source counts are DP1029, INDIA472 and ENGLISH199.
+2. Within-source categorical Chow-Liu trees use empirical natural-log mutual
+   information, root at gender, and conditional-count smoothing of strength5.
+   Source schemas remain separate; respondents are never joined. Missing source
+   responses are modeled categories, while other-schema blanks mean unmeasured.
+3. English age uses documented internal bins and observed within-bin ages.
+   Employment fields follow the documented consistency rule. Full-response exact
+   copies of source or generated records are rejected across the four replicas,
+   followed by deterministic within-replica shuffling. This is not formal privacy.
+4. Appended questionnaire seeds are 2026112101, 2026112102, 2026112103 and
+   2026112104, distinct from legacy generation. SHA256 of UTF8
+   seed|synthetic_id|field_name supplies the first64 bits, shifted11, divided by
+   2^53 to give u. Awareness=1+floor(5u); ethics=ABCD[floor(4u)]; incident=Yes
+   when its own draw u<0.25. All fields are artificial and marked simulated with
+   version education_incident_v1. Incident labels are independent of predictors.
+5. Simulated incident Yes/No counts are 119/381,100/400,128/372,115/385. They do
+   not estimate real prevalence. Original synthetic tradeoff tasks use167 INDIA
+   rows and8 legacy predictors; new incident tasks use500 rows and10 simulated
+   awareness/ethics predictors, excluding labels, IDs and generation metadata.
+6. The original generator/extension builder are archived outside this package.
+   The raw INDIA source workbook is absent from the six-input package. Legacy
+   generator source/version, any undocumented flags and exact raw-source
+   regeneration remain unverified. No older source-derived record was regenerated
+   here. When environment['synthetic_generation_audit'] is supplied, its executed
+   reconstruction checks are rendered separately. Rechecking all appended
+   questionnaire fields does not regenerate the legacy Chow-Liu records.
+
+Separate evaluation seeds
+- Primary split seed42; extra outer split seeds43,44,45,46.
+- Random Forest and SMOTE-family resampling each use42 as separate roles.
+- Inner CV shuffle uses the current outer split seed. It uses up to3 folds,
+  reduced by smallest class support; fewer than2 valid folds invokes fixed
+  fallback. Four independent simulated incident tasks deliberately skip search.
+- The default optimized workflow uses training-only eight-candidate selection
+  for8 eligible tasks. Do not describe all12 tasks as exactly3-fold optimized.
+
+Interpretation
+- Read actual model, consistency and SHAP statuses. The context table extracts
+  failed candidates, fixed fallbacks, reduced fold counts and small primary
+  training classes from the supplied audit objects; missing audit fields are
+  not successful observations.
+- Five overlapping train/test splits describe split sensitivity; their sample
+  SD is not an independent-cohort confidence interval.
+- Limited public samples and related synthetic replicas do not establish
+  population validity, big-data scalability, causal effects, formal privacy,
+  fairness, ethical decision-making or compliance. Public source provenance and
+  licensing were not independently established by the supplied file package.
+- SHAP describes fitted model behavior. Public targets are self-reported past
+  incidents; simulated targets use a different past12-month definition. Neither
+  is a verified present/future security label. Missing/declined is not secured.
+- Timing and sampled RSS depend on host/run/sampling conditions. Tree arrays
+  omit other model/process memory. A controlled finite-scale benchmark can
+  support only its actual tested scope, not a new asymptotic complexity claim.
+- A defensible contribution is the integration and auditable evaluation of
+  existing methods across declared tasks. A new algorithm or theoretical
+  novelty is not established by these experiments alone.
+
+Sources already supplied with the project
+- SYNTHETIC_DATA_NOTES.txt; four workbook Method/Validation/Dictionary/Value labels
+  sheets; README.txt; MANIFEST.json; main program and rf_optimization.py.
+- Existing project documentation links: scikit-learn RandomForestClassifier,
+  imbalanced-learn SMOTE/SMOTEN/SMOTENC, and SHAP TreeExplainer official docs.
+  The context module reuses those links without adding external factual claims.

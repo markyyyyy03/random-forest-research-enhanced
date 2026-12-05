@@ -1,0 +1,71 @@
+# Synthetic privacy and cybersecurity datasets
+
+Four datasets, 500 rows each (2000 rows total), based on the three supplied spreadsheets. All records are synthetic.
+
+The matching XLSX workbooks contain the same data, a codebook, complete response value labels, methodology and validation diagnostics. CSV files contain the 80-column data table only: the original 66 columns plus 14 fields added on 21 November 2026. Encoding is UTF-8 with BOM for Excel. Synthetic flags are represented as TRUE in CSV and native booleans in XLSX.
+
+Each dataset contains 167 DP records, 167 INDIA records and 166 ENGLISH records. Each record's original fields follow one source schema. Original fields from other schemas are blank because those measurements were not collected in that source. Within-schema blanks represent modeled missing source responses. Original respondents were never linked across sources. The separate education questionnaire extension described below is simulated for every row and does not represent newly collected measurements.
+
+## Sources
+
+- **DP**: `Data Privacy form.xlsx`, sheet `Form Responses 1`. Main-table rows: 1064; used: 1029. Excluded 35 malformed records at Excel rows 2–36, detected by invalid platform-use categories. Omitted timestamp and mixed-quality location. Normalized trust capitalization, confidence capitalization, occasional-frequency spelling and device-set order. Policy reading missing in 786 retained records; final questions each have 12 missing values.
+- **INDIA**: `Privacy_Utility_Tradeoff_India_Sample_472.xlsx`, sheet `Sheet1`. Main-table rows: 472; used: 472. Omitted original Respondent_ID. All 472 main-sheet rows used. Original age bands and category labels retained.
+- **ENGLISH**: `responses_english (1).xlsx`, sheet ` Data`. Main-table rows: 199; used: 199. Only the accepted Data sheet used; excluded all 4 records in Rejected Responses. Omitted free-text job title, cybersecurity interests and feedback (source columns J, AN, AP). Retained curated job category in K. Quiz answers are labeled codes and are not scored. Source employment has 12 work-model inconsistencies and 4 nonworking job entries; synthetic records enforce a disclosed consistency rule.
+
+## Generation and limitations
+
+All 2000 records are synthetic, generated as four separately seeded replicas of the same method. Each replica has exactly 500 rows: DP 167, INDIA 167, ENGLISH 166. The balanced allocation is a design choice, not the original sample mixture. Replicas are also deduplicated against one another.
+
+Each row uses one source survey schema. The surveys describe different samples and measure different variables; no source respondents were linked or joined, and unmeasured source-specific fields were not imputed. Gender is the only harmonized measurement. Original source age bands remain source-specific.
+
+Within each source, fit a categorical Chow–Liu maximum-mutual-information spanning tree using empirical category counts and natural-log mutual information. Root the fitted tree at gender. Sample the root from its empirical marginal; sample each child from (conditional counts + 5 × its empirical marginal probabilities) / (parent count + 5). Categories not observed in the cleaned source are never introduced.
+
+Missing source responses are an explicit modeled category; in the delivered table they are blank. Blanks outside the applicable source schema mean not measured by that survey. These two meanings can be distinguished using source_schema. Missingness patterns are approximated, not preserved exactly.
+
+English age uses internal model bins 17 or younger, 18–25, 26–35, 36–45, and 46 or older; exact integer age is subsequently sampled from observed source ages within the selected bin. This approximates within-bin age relationships. English self-rated knowledge is modeled as an ordinal categorical response and exported as an integer, with missing allowed.
+
+English work model and curated job are excluded from the tree. For a synthetic nonworking record, work model is I don't work and curated job is blank. For a working record, jointly draw work model and optional curated job from the 108 working source records. Past workplace training remains possible for nonworking records because the question includes previous employment.
+
+English multiple-choice quiz responses use stable question-specific QxxAyy codes. Full observed response text is supplied in Value labels; the codes do not denote correctness and no quiz score is inferred. Questions referencing images remain source response labels; images and an answer key were not supplied.
+
+Reject any generated complete cleaned response that exactly matches a source record or another generated response across all four replicas. This check excludes synthetic IDs, flags and structural blanks. These controls prevent exact full-record copies but do not provide differential privacy, anonymity guarantees, or protection against all inference risks.
+
+Marginal total variation distance is 0.5 × sum of absolute source-versus-synthetic category-share differences, including missing responses. It lies between 0 and 1. Means are reported only for exact English age and self-rated knowledge. Diagnostics describe marginal fidelity; they do not establish correlation, predictive, causal or population validity.
+
+The files are suitable for labeled demonstrations, software testing and exploratory method development. They are not newly collected participant responses and should not be reported as original survey evidence. The supplied files were treated as reference data; their public provenance and licensing were not independently verified.
+
+Reproducibility: NumPy default_rng with seeds 2026112001, 2026112002, 2026112003 and 2026112004. Record order is deterministically shuffled within each replica after generation. Built on 20 November 2026 (Asia/Manila user date).
+
+## Validation
+
+| Dataset | Seed | Rows | Source matches | Duplicate records | Average marginal TV (DP / INDIA / ENGLISH) |
+|---|---:|---:|---:|---:|---|
+| 01 | 2026112001 | 500 | 0 | 0 | 0.051 / 0.048 / 0.042 |
+| 02 | 2026112002 | 500 | 0 | 0 | 0.042 / 0.045 / 0.048 |
+| 03 | 2026112003 | 500 | 0 | 0 | 0.046 / 0.031 / 0.040 |
+| 04 | 2026112004 | 500 | 0 | 0 | 0.050 / 0.046 / 0.036 |
+
+Across all four files, 2000 synthetic IDs and 2000 complete response records are unique. All domain, structural missingness, native type and synthetic employment consistency checks passed. Exact-copy rejection does not establish formal privacy.
+
+## Education questionnaire and simulated incident target
+
+On 21 November 2026, seven privacy-awareness statements and three ethical scenarios supplied by the thesis author were added without changing the original 66 columns, 500 rows per file, IDs, or row order. Exact question text is in each workbook's Dictionary sheet. The Value labels sheet includes the 1–5 agreement scale and all A–D scenario options.
+
+The new incident question is: **Have you experienced a data breach, identity theft, an online scam, or unauthorized access to a school or personal account in the past 12 months?** Its column is `edu_incident_past_12_months`, with Yes/No values. This time window differs from the public surveys' lifetime incident questions.
+
+The 14 appended fields are `edu_privacy_awareness_01` through `_07`, `edu_ethics_scenario_01` through `_03`, `edu_incident_past_12_months`, and three metadata fields: `edu_questionnaire_is_simulated`, `edu_questionnaire_generation_version`, and `edu_questionnaire_seed`. The simulation flag is TRUE and the protocol version is `education_incident_v1` on every row. No combined awareness score, ethics score, or correct-answer target is inferred.
+
+All eleven appended responses are artificial. For each record and field, hash the UTF-8 string `seed|synthetic_id|field_name` with SHA-256, take the first 64 bits as an unsigned big-endian integer, shift right by 11, and divide by 2^53 to obtain a reproducible fraction `u` in [0,1). Seeds are 2026112101, 2026112102, 2026112103 and 2026112104 for files 01–04 respectively. Awareness responses use `1 + floor(5u)` and scenario choices use `ABCD[floor(4u)]`. The incident answer is Yes when its own draw is below 0.25, otherwise No. The 25% probability is a fixed testing assumption, not observed incident prevalence.
+
+Incident labels are independent of the new predictors and original source variables. Seeds and distributions were fixed before viewing any model results, and were not changed to improve scores. Synthetic recall therefore tests the classification workflow under this simulation. It does not measure actual student security, privacy protection, incident prevalence, or real-world detection ability. Independent labels intentionally contain no designed predictive relationship.
+
+In this sharing package the advanced Random Forest script reads the six workbooks in its adjacent data folder by default. It uses all 500 rows and exactly the ten new awareness/ethics fields for each additional simulated incident task. It excludes the incident target, IDs, source schema, simulation metadata, and legacy incident answers from those predictors. Original synthetic tradeoff tasks still use the original eight India predictors and the 167 INDIA rows per workbook. Public surveys retain their original files and incident definitions. An explicit `--data-dir` overrides the default input routing.
+
+| Synthetic file | Questionnaire seed | Simulated Yes | Simulated No |
+|---|---:|---:|---:|
+| 01 | 2026112101 | 119 | 381 |
+| 02 | 2026112102 | 100 | 400 |
+| 03 | 2026112103 | 128 | 372 |
+| 04 | 2026112104 | 115 | 385 |
+
+The original marginal-fidelity diagnostics cover only the original 66 source-derived fields. They do not validate this independent questionnaire simulation. Native Excel tables, dictionaries, labels, method notes and CSV companions were extended to the new schema. Original workbook/CSV copies and the extension builder are archived in the author’s original project. The supplied workbooks include all question wording, answer codes, generation seeds and simulation methods required to interpret these generated inputs.

@@ -1,0 +1,38 @@
+﻿analysis,dataset,target,simulated_incident,class,precision,recall,f1-score,support,TP,FP,FN,TN,specificity,precision_defined,recall_defined
+1,Data Privacy form.xlsx,2. How concerned are you about your privacy online?,False,Not concerned,0.38513513513513514,0.6333333333333333,0.4789915966386555,90,57,91,33,128,0.5844748858447488,True,True
+1,Data Privacy form.xlsx,2. How concerned are you about your privacy online?,False,Somewhat concerned,0.6025641025641025,0.376,0.4630541871921182,125,47,31,78,153,0.8315217391304348,True,True
+1,Data Privacy form.xlsx,2. How concerned are you about your privacy online?,False,Very concerned,0.39759036144578314,0.35106382978723405,0.3728813559322034,94,33,50,61,165,0.7674418604651163,True,True
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,1,0.0,0.0,0.0,1,0,1,1,57,0.9827586206896551,True,True
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,10,0.0,0.0,0.0,3,0,0,3,56,1.0,False,True
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,2,0.0,0.0,0.0,1,0,0,1,58,1.0,False,True
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,3,0.0,0.0,0.0,5,0,5,5,49,0.9074074074074074,True,True
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,4,0.0,0.0,0.0,4,0,1,4,54,0.9818181818181818,True,True
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,5,0.0,0.0,0.0,6,0,4,6,49,0.9245283018867925,True,True
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,6,0.2777777777777778,0.45454545454545453,0.3448275862068966,11,5,13,6,35,0.7291666666666666,True,True
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,7,0.18181818181818182,0.2,0.19047619047619047,10,2,9,8,40,0.8163265306122449,True,True
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,8,0.2222222222222222,0.2,0.21052631578947367,10,2,7,8,42,0.8571428571428571,True,True
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,9,0.2,0.25,0.2222222222222222,8,2,8,6,43,0.8431372549019608,True,True
+3,synthetic_dataset_01.xlsx,Trade_Off_Acceptance,False,High,0.45,0.6,0.5142857142857142,15,9,11,6,25,0.6944444444444444,True,True
+3,synthetic_dataset_01.xlsx,Trade_Off_Acceptance,False,Low,0.4375,0.6363636363636364,0.5185185185185185,11,7,9,4,31,0.775,True,True
+3,synthetic_dataset_01.xlsx,Trade_Off_Acceptance,False,Moderate,0.5333333333333333,0.32,0.4,25,8,7,17,19,0.7307692307692307,True,True
+4,synthetic_dataset_02.xlsx,Trade_Off_Acceptance,False,High,0.5714285714285714,0.42105263157894735,0.48484848484848486,19,8,6,11,26,0.8125,True,True
+4,synthetic_dataset_02.xlsx,Trade_Off_Acceptance,False,Low,0.45454545454545453,0.4166666666666667,0.43478260869565216,12,5,6,7,33,0.8461538461538461,True,True
+4,synthetic_dataset_02.xlsx,Trade_Off_Acceptance,False,Moderate,0.46153846153846156,0.6,0.5217391304347826,20,12,14,8,17,0.5483870967741935,True,True
+5,synthetic_dataset_03.xlsx,Trade_Off_Acceptance,False,High,0.43333333333333335,0.7222222222222222,0.5416666666666666,18,13,17,5,16,0.48484848484848486,True,True
+5,synthetic_dataset_03.xlsx,Trade_Off_Acceptance,False,Low,0.375,0.3,0.3333333333333333,10,3,5,7,36,0.8780487804878049,True,True
+5,synthetic_dataset_03.xlsx,Trade_Off_Acceptance,False,Moderate,0.5384615384615384,0.30434782608695654,0.3888888888888889,23,7,6,16,22,0.7857142857142857,True,True
+6,synthetic_dataset_04.xlsx,Trade_Off_Acceptance,False,High,0.4,0.42857142857142855,0.41379310344827586,14,6,9,8,28,0.7567567567567568,True,True
+6,synthetic_dataset_04.xlsx,Trade_Off_Acceptance,False,Low,0.35,0.4117647058823529,0.3783783783783784,17,7,13,10,21,0.6176470588235294,True,True
+6,synthetic_dataset_04.xlsx,Trade_Off_Acceptance,False,Moderate,0.4375,0.35,0.3888888888888889,20,7,9,13,22,0.7096774193548387,True,True
+7,Data Privacy form.xlsx,11.  Have you ever experienced a data breach or identity theft?,False,Reported incident,0.5,0.36054421768707484,0.4189723320158103,147,53,53,94,106,0.6666666666666666,True,True
+7,Data Privacy form.xlsx,11.  Have you ever experienced a data breach or identity theft?,False,Secured (no incident reported),0.53,0.6666666666666666,0.5905292479108635,159,106,94,53,53,0.36054421768707484,True,True
+8,responses_english (1).xlsx,S2Q16) Have you ever been a victim of online scams or had any of your accounts hacked through purely digital means? (This does not take into account access due to theft of electronic devices and physical intrusions.),False,Reported incident,0.375,0.15,0.21428571428571427,20,3,5,17,35,0.875,True,True
+8,responses_english (1).xlsx,S2Q16) Have you ever been a victim of online scams or had any of your accounts hacked through purely digital means? (This does not take into account access due to theft of electronic devices and physical intrusions.),False,Secured (no incident reported),0.6730769230769231,0.875,0.7608695652173914,40,35,17,5,3,0.15,True,True
+9,synthetic_dataset_01.xlsx,edu_incident_past_12_months,True,Reported incident,0.125,0.05555555555555555,0.07692307692307693,36,2,14,34,100,0.8771929824561403,True,True
+9,synthetic_dataset_01.xlsx,edu_incident_past_12_months,True,Secured (no incident reported),0.746268656716418,0.8771929824561403,0.8064516129032258,114,100,34,14,2,0.05555555555555555,True,True
+10,synthetic_dataset_02.xlsx,edu_incident_past_12_months,True,Reported incident,0.21428571428571427,0.1,0.13636363636363635,30,3,11,27,109,0.9083333333333333,True,True
+10,synthetic_dataset_02.xlsx,edu_incident_past_12_months,True,Secured (no incident reported),0.8014705882352942,0.9083333333333333,0.8515625,120,109,27,11,3,0.1,True,True
+11,synthetic_dataset_03.xlsx,edu_incident_past_12_months,True,Reported incident,0.7,0.18421052631578946,0.2916666666666667,38,7,3,31,109,0.9732142857142857,True,True
+11,synthetic_dataset_03.xlsx,edu_incident_past_12_months,True,Secured (no incident reported),0.7785714285714286,0.9732142857142857,0.8650793650793651,112,109,31,3,7,0.18421052631578946,True,True
+12,synthetic_dataset_04.xlsx,edu_incident_past_12_months,True,Reported incident,0.25,0.08571428571428572,0.1276595744680851,35,3,9,32,106,0.9217391304347826,True,True
+12,synthetic_dataset_04.xlsx,edu_incident_past_12_months,True,Secured (no incident reported),0.7681159420289855,0.9217391304347826,0.8379446640316206,115,106,32,9,3,0.08571428571428572,True,True

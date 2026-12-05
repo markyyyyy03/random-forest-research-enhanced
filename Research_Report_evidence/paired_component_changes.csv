@@ -1,0 +1,49 @@
+﻿dataset,target,seed,repeat,component,other_condition,accuracy_change_pp,macro_f1_change_pp,fit_seconds_change,sampled_peak_rss_mib_change
+Data Privacy form.xlsx,2. How concerned are you about your privacy online?,42,1,SMOTE-family,CV off,1.6181229773462757,5.0413010369514675,0.22714109999924403,1.21875
+Data Privacy form.xlsx,2. How concerned are you about your privacy online?,42,1,SMOTE-family,CV on,2.9126213592232997,5.635585198412086,1.3431388000008155,0.60546875
+Data Privacy form.xlsx,2. How concerned are you about your privacy online?,42,1,CV selection,SMOTE-family off,0.0,0.8203343481424263,13.75702099999944,20.87109375
+Data Privacy form.xlsx,2. How concerned are you about your privacy online?,42,1,CV selection,SMOTE-family on,1.294498381877024,1.414618509603044,14.873018700001012,20.2578125
+responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",42,1,SMOTE-family,CV off,0.0,1.5601392071980302,0.4169478000003437,1.9375
+responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",42,1,SMOTE-family,CV on,1.6949152542372892,4.383016879920905,3.2813170999997965,3.6015625
+responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",42,1,CV selection,SMOTE-family off,-5.084745762711865,-3.5919460656302764,8.683799100001124,5.64453125
+responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",42,1,CV selection,SMOTE-family on,-3.3898305084745757,-0.7690683929074016,11.548168400000577,7.30859375
+synthetic_dataset_01.xlsx,Trade_Off_Acceptance,42,1,SMOTE-family,CV off,5.882352941176472,6.79755883439756,0.013293200000589422,0.71875
+synthetic_dataset_01.xlsx,Trade_Off_Acceptance,42,1,SMOTE-family,CV on,-1.9607843137254888,-0.4498225357318031,0.21662250000008498,1.88671875
+synthetic_dataset_01.xlsx,Trade_Off_Acceptance,42,1,CV selection,SMOTE-family off,9.80392156862745,9.44937373044074,6.287061999999423,2.90234375
+synthetic_dataset_01.xlsx,Trade_Off_Acceptance,42,1,CV selection,SMOTE-family on,1.9607843137254888,2.201992360311378,6.490391299998919,4.0703125
+synthetic_dataset_02.xlsx,Trade_Off_Acceptance,42,1,SMOTE-family,CV off,3.9215686274509776,4.420475662267032,0.04496729999937088,-0.19140625
+synthetic_dataset_02.xlsx,Trade_Off_Acceptance,42,1,SMOTE-family,CV on,7.8431372549019605,8.235712283231205,1.0776861000003919,0.53125
+synthetic_dataset_02.xlsx,Trade_Off_Acceptance,42,1,CV selection,SMOTE-family off,0.0,0.0,5.8092822999997225,3.2578125
+synthetic_dataset_02.xlsx,Trade_Off_Acceptance,42,1,CV selection,SMOTE-family on,3.9215686274509833,3.815236620964174,6.8420011000007435,3.98046875
+synthetic_dataset_03.xlsx,Trade_Off_Acceptance,42,1,SMOTE-family,CV off,0.0,-0.045073157201303005,0.015226200000142853,-0.3359375
+synthetic_dataset_03.xlsx,Trade_Off_Acceptance,42,1,SMOTE-family,CV on,0.0,-0.253718016875909,0.9519525999994585,0.32421875
+synthetic_dataset_03.xlsx,Trade_Off_Acceptance,42,1,CV selection,SMOTE-family off,-7.8431372549019605,-6.606551343393452,5.933628100000533,3.01171875
+synthetic_dataset_03.xlsx,Trade_Off_Acceptance,42,1,CV selection,SMOTE-family on,-7.8431372549019605,-6.815196203068058,6.8703544999998485,3.671875
+synthetic_dataset_04.xlsx,Trade_Off_Acceptance,42,1,SMOTE-family,CV off,-1.9607843137254888,-2.388493859082097,0.025170799999614246,0.74609375
+synthetic_dataset_04.xlsx,Trade_Off_Acceptance,42,1,SMOTE-family,CV on,-11.764705882352938,-11.676578303239504,0.2519572999999582,0.640625
+synthetic_dataset_04.xlsx,Trade_Off_Acceptance,42,1,CV selection,SMOTE-family off,5.882352941176467,5.653100464345845,5.982080699999642,3.07421875
+synthetic_dataset_04.xlsx,Trade_Off_Acceptance,42,1,CV selection,SMOTE-family on,-3.9215686274509833,-3.6349839798115626,6.208867199999986,2.96875
+Data Privacy form.xlsx,11.  Have you ever experienced a data breach or identity theft?,42,1,SMOTE-family,CV off,-2.614379084967322,-1.9779169946022024,0.093225400000847,1.21875
+Data Privacy form.xlsx,11.  Have you ever experienced a data breach or identity theft?,42,1,SMOTE-family,CV on,-1.9607843137254943,-0.5654852359690654,-0.07959510000000591,0.91015625
+Data Privacy form.xlsx,11.  Have you ever experienced a data breach or identity theft?,42,1,CV selection,SMOTE-family off,-1.9607843137254832,-2.4279566653226614,12.828495300001123,12.6953125
+Data Privacy form.xlsx,11.  Have you ever experienced a data breach or identity theft?,42,1,CV selection,SMOTE-family on,-1.3071895424836555,-1.0155249066895244,12.65567480000027,12.38671875
+responses_english (1).xlsx,S2Q16) Have you ever been a victim of online scams or had any of your accounts hacked through purely digital means? (This does not take into account access due to theft of electronic devices and physical intrusions.),42,1,SMOTE-family,CV off,-11.66666666666667,-2.50292397660819,0.10133760000007896,1.46484375
+responses_english (1).xlsx,S2Q16) Have you ever been a victim of online scams or had any of your accounts hacked through purely digital means? (This does not take into account access due to theft of electronic devices and physical intrusions.),42,1,SMOTE-family,CV on,-6.666666666666665,3.3642480450991052,1.0686227000005601,1.78515625
+responses_english (1).xlsx,S2Q16) Have you ever been a victim of online scams or had any of your accounts hacked through purely digital means? (This does not take into account access due to theft of electronic devices and physical intrusions.),42,1,CV selection,SMOTE-family off,-5.000000000000004,-5.867172021707296,8.737060799999199,3.1484375
+responses_english (1).xlsx,S2Q16) Have you ever been a victim of online scams or had any of your accounts hacked through purely digital means? (This does not take into account access due to theft of electronic devices and physical intrusions.),42,1,CV selection,SMOTE-family on,0.0,0.0,9.70434589999968,3.46875
+synthetic_dataset_01.xlsx,edu_incident_past_12_months,42,1,SMOTE-family,CV off,-7.333333333333325,1.2029550236345221,0.05997939999906521,0.9140625
+synthetic_dataset_01.xlsx,edu_incident_past_12_months,42,1,SMOTE-family,CV on,-6.666666666666665,-0.28751294194680477,0.8826994000010018,1.33984375
+synthetic_dataset_01.xlsx,edu_incident_past_12_months,42,1,CV selection,SMOTE-family off,0.0,0.0,7.395187699999042,6.6328125
+synthetic_dataset_01.xlsx,edu_incident_past_12_months,42,1,CV selection,SMOTE-family on,0.6666666666666599,-1.4904679655813269,8.217907700000978,7.05859375
+synthetic_dataset_02.xlsx,edu_incident_past_12_months,42,1,SMOTE-family,CV off,-4.666666666666663,5.1583886025684365,0.038988599999356666,1.48828125
+synthetic_dataset_02.xlsx,edu_incident_past_12_months,42,1,SMOTE-family,CV on,-8.666666666666668,3.1122674833545694,-2.162925599999653,2.3359375
+synthetic_dataset_02.xlsx,edu_incident_past_12_months,42,1,CV selection,SMOTE-family off,0.666666666666671,0.20652622883106098,6.955833499999244,5.5703125
+synthetic_dataset_02.xlsx,edu_incident_past_12_months,42,1,CV selection,SMOTE-family on,-3.3333333333333326,-1.8395948903828063,4.753919300000234,6.41796875
+synthetic_dataset_03.xlsx,edu_incident_past_12_months,42,1,SMOTE-family,CV off,2.0000000000000018,12.36132162856301,0.03842340000119293,0.3046875
+synthetic_dataset_03.xlsx,edu_incident_past_12_months,42,1,SMOTE-family,CV on,2.0000000000000018,12.36132162856301,0.37632859999939683,2.55078125
+synthetic_dataset_03.xlsx,edu_incident_past_12_months,42,1,CV selection,SMOTE-family off,0.0,0.0,4.187211800001023,5.578125
+synthetic_dataset_03.xlsx,edu_incident_past_12_months,42,1,CV selection,SMOTE-family on,0.0,0.0,4.525116999999227,7.82421875
+synthetic_dataset_04.xlsx,edu_incident_past_12_months,42,1,SMOTE-family,CV off,-4.0000000000000036,4.883985509890943,0.05092069999955129,1.10546875
+synthetic_dataset_04.xlsx,edu_incident_past_12_months,42,1,SMOTE-family,CV on,-4.666666666666675,2.6838831364291105,0.546929099999943,1.98046875
+synthetic_dataset_04.xlsx,edu_incident_past_12_months,42,1,CV selection,SMOTE-family off,0.0,0.0,4.200563999999758,6.24609375
+synthetic_dataset_04.xlsx,edu_incident_past_12_months,42,1,CV selection,SMOTE-family on,-0.666666666666671,-2.200102373461832,4.69657240000015,7.12109375

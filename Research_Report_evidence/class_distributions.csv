@@ -1,0 +1,38 @@
+﻿analysis,dataset,target,simulated_incident,class_label,usable_dataset,original_training,resampled_training,unchanged_test,sampler
+1,Data Privacy form.xlsx,2. How concerned are you about your privacy online?,False,Not concerned,301,211,291,90,SMOTEN
+1,Data Privacy form.xlsx,2. How concerned are you about your privacy online?,False,Somewhat concerned,416,291,291,125,SMOTEN
+1,Data Privacy form.xlsx,2. How concerned are you about your privacy online?,False,Very concerned,312,218,291,94,SMOTEN
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,1,4,3,3,1,No resampling
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,10,9,6,6,3,No resampling
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,2,4,3,3,1,No resampling
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,3,17,12,12,5,No resampling
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,4,13,9,9,4,No resampling
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,5,20,14,14,6,No resampling
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,6,37,26,26,11,No resampling
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,7,32,22,22,10,No resampling
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,8,32,22,22,10,No resampling
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,9,28,20,20,8,No resampling
+3,synthetic_dataset_01.xlsx,Trade_Off_Acceptance,False,High,48,33,33,15,No resampling
+3,synthetic_dataset_01.xlsx,Trade_Off_Acceptance,False,Low,37,26,26,11,No resampling
+3,synthetic_dataset_01.xlsx,Trade_Off_Acceptance,False,Moderate,82,57,57,25,No resampling
+4,synthetic_dataset_02.xlsx,Trade_Off_Acceptance,False,High,64,45,45,19,No resampling
+4,synthetic_dataset_02.xlsx,Trade_Off_Acceptance,False,Low,38,26,26,12,No resampling
+4,synthetic_dataset_02.xlsx,Trade_Off_Acceptance,False,Moderate,65,45,45,20,No resampling
+5,synthetic_dataset_03.xlsx,Trade_Off_Acceptance,False,High,58,40,52,18,SMOTEN
+5,synthetic_dataset_03.xlsx,Trade_Off_Acceptance,False,Low,34,24,52,10,SMOTEN
+5,synthetic_dataset_03.xlsx,Trade_Off_Acceptance,False,Moderate,75,52,52,23,SMOTEN
+6,synthetic_dataset_04.xlsx,Trade_Off_Acceptance,False,High,46,32,46,14,SMOTEN
+6,synthetic_dataset_04.xlsx,Trade_Off_Acceptance,False,Low,55,38,46,17,SMOTEN
+6,synthetic_dataset_04.xlsx,Trade_Off_Acceptance,False,Moderate,66,46,46,20,SMOTEN
+7,Data Privacy form.xlsx,11.  Have you ever experienced a data breach or identity theft?,False,Reported incident,487,340,340,147,No resampling
+7,Data Privacy form.xlsx,11.  Have you ever experienced a data breach or identity theft?,False,Secured (no incident reported),530,371,371,159,No resampling
+8,responses_english (1).xlsx,S2Q16) Have you ever been a victim of online scams or had any of your accounts hacked through purely digital means? (This does not take into account access due to theft of electronic devices and physical intrusions.),False,Reported incident,66,46,46,20,No resampling
+8,responses_english (1).xlsx,S2Q16) Have you ever been a victim of online scams or had any of your accounts hacked through purely digital means? (This does not take into account access due to theft of electronic devices and physical intrusions.),False,Secured (no incident reported),132,92,92,40,No resampling
+9,synthetic_dataset_01.xlsx,edu_incident_past_12_months,True,Reported incident,119,83,267,36,SMOTEN
+9,synthetic_dataset_01.xlsx,edu_incident_past_12_months,True,Secured (no incident reported),381,267,267,114,SMOTEN
+10,synthetic_dataset_02.xlsx,edu_incident_past_12_months,True,Reported incident,100,70,280,30,SMOTEN
+10,synthetic_dataset_02.xlsx,edu_incident_past_12_months,True,Secured (no incident reported),400,280,280,120,SMOTEN
+11,synthetic_dataset_03.xlsx,edu_incident_past_12_months,True,Reported incident,128,90,260,38,SMOTEN
+11,synthetic_dataset_03.xlsx,edu_incident_past_12_months,True,Secured (no incident reported),372,260,260,112,SMOTEN
+12,synthetic_dataset_04.xlsx,edu_incident_past_12_months,True,Reported incident,115,80,270,35,SMOTEN
+12,synthetic_dataset_04.xlsx,edu_incident_past_12_months,True,Secured (no incident reported),385,270,270,115,SMOTEN

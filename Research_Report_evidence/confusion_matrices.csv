@@ -1,0 +1,170 @@
+﻿analysis,dataset,target,simulated_incident,actual,predicted,count
+1,Data Privacy form.xlsx,2. How concerned are you about your privacy online?,False,Not concerned,Not concerned,57
+1,Data Privacy form.xlsx,2. How concerned are you about your privacy online?,False,Not concerned,Somewhat concerned,12
+1,Data Privacy form.xlsx,2. How concerned are you about your privacy online?,False,Not concerned,Very concerned,21
+1,Data Privacy form.xlsx,2. How concerned are you about your privacy online?,False,Somewhat concerned,Not concerned,49
+1,Data Privacy form.xlsx,2. How concerned are you about your privacy online?,False,Somewhat concerned,Somewhat concerned,47
+1,Data Privacy form.xlsx,2. How concerned are you about your privacy online?,False,Somewhat concerned,Very concerned,29
+1,Data Privacy form.xlsx,2. How concerned are you about your privacy online?,False,Very concerned,Not concerned,42
+1,Data Privacy form.xlsx,2. How concerned are you about your privacy online?,False,Very concerned,Somewhat concerned,19
+1,Data Privacy form.xlsx,2. How concerned are you about your privacy online?,False,Very concerned,Very concerned,33
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,1,1,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,1,10,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,1,2,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,1,3,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,1,4,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,1,5,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,1,6,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,1,7,1
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,1,8,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,1,9,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,10,1,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,10,10,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,10,2,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,10,3,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,10,4,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,10,5,1
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,10,6,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,10,7,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,10,8,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,10,9,2
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,2,1,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,2,10,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,2,2,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,2,3,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,2,4,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,2,5,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,2,6,1
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,2,7,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,2,8,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,2,9,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,3,1,1
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,3,10,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,3,2,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,3,3,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,3,4,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,3,5,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,3,6,2
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,3,7,1
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,3,8,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,3,9,1
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,4,1,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,4,10,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,4,2,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,4,3,1
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,4,4,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,4,5,1
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,4,6,2
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,4,7,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,4,8,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,4,9,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,5,1,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,5,10,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,5,2,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,5,3,1
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,5,4,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,5,5,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,5,6,1
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,5,7,3
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,5,8,1
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,5,9,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,6,1,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,6,10,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,6,2,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,6,3,1
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,6,4,1
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,6,5,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,6,6,5
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,6,7,2
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,6,8,2
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,6,9,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,7,1,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,7,10,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,7,2,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,7,3,1
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,7,4,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,7,5,1
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,7,6,3
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,7,7,2
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,7,8,2
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,7,9,1
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,8,1,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,8,10,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,8,2,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,8,3,1
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,8,4,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,8,5,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,8,6,2
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,8,7,1
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,8,8,2
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,8,9,4
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,9,1,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,9,10,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,9,2,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,9,3,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,9,4,0
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,9,5,1
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,9,6,2
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,9,7,1
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,9,8,2
+2,responses_english (1).xlsx,"S4Q2) How do you assess the extent of your knowledge of basic cybersecurity, given the questions answered previously?",False,9,9,2
+3,synthetic_dataset_01.xlsx,Trade_Off_Acceptance,False,High,High,9
+3,synthetic_dataset_01.xlsx,Trade_Off_Acceptance,False,High,Low,1
+3,synthetic_dataset_01.xlsx,Trade_Off_Acceptance,False,High,Moderate,5
+3,synthetic_dataset_01.xlsx,Trade_Off_Acceptance,False,Low,High,2
+3,synthetic_dataset_01.xlsx,Trade_Off_Acceptance,False,Low,Low,7
+3,synthetic_dataset_01.xlsx,Trade_Off_Acceptance,False,Low,Moderate,2
+3,synthetic_dataset_01.xlsx,Trade_Off_Acceptance,False,Moderate,High,9
+3,synthetic_dataset_01.xlsx,Trade_Off_Acceptance,False,Moderate,Low,8
+3,synthetic_dataset_01.xlsx,Trade_Off_Acceptance,False,Moderate,Moderate,8
+4,synthetic_dataset_02.xlsx,Trade_Off_Acceptance,False,High,High,8
+4,synthetic_dataset_02.xlsx,Trade_Off_Acceptance,False,High,Low,2
+4,synthetic_dataset_02.xlsx,Trade_Off_Acceptance,False,High,Moderate,9
+4,synthetic_dataset_02.xlsx,Trade_Off_Acceptance,False,Low,High,2
+4,synthetic_dataset_02.xlsx,Trade_Off_Acceptance,False,Low,Low,5
+4,synthetic_dataset_02.xlsx,Trade_Off_Acceptance,False,Low,Moderate,5
+4,synthetic_dataset_02.xlsx,Trade_Off_Acceptance,False,Moderate,High,4
+4,synthetic_dataset_02.xlsx,Trade_Off_Acceptance,False,Moderate,Low,4
+4,synthetic_dataset_02.xlsx,Trade_Off_Acceptance,False,Moderate,Moderate,12
+5,synthetic_dataset_03.xlsx,Trade_Off_Acceptance,False,High,High,13
+5,synthetic_dataset_03.xlsx,Trade_Off_Acceptance,False,High,Low,1
+5,synthetic_dataset_03.xlsx,Trade_Off_Acceptance,False,High,Moderate,4
+5,synthetic_dataset_03.xlsx,Trade_Off_Acceptance,False,Low,High,5
+5,synthetic_dataset_03.xlsx,Trade_Off_Acceptance,False,Low,Low,3
+5,synthetic_dataset_03.xlsx,Trade_Off_Acceptance,False,Low,Moderate,2
+5,synthetic_dataset_03.xlsx,Trade_Off_Acceptance,False,Moderate,High,12
+5,synthetic_dataset_03.xlsx,Trade_Off_Acceptance,False,Moderate,Low,4
+5,synthetic_dataset_03.xlsx,Trade_Off_Acceptance,False,Moderate,Moderate,7
+6,synthetic_dataset_04.xlsx,Trade_Off_Acceptance,False,High,High,6
+6,synthetic_dataset_04.xlsx,Trade_Off_Acceptance,False,High,Low,5
+6,synthetic_dataset_04.xlsx,Trade_Off_Acceptance,False,High,Moderate,3
+6,synthetic_dataset_04.xlsx,Trade_Off_Acceptance,False,Low,High,4
+6,synthetic_dataset_04.xlsx,Trade_Off_Acceptance,False,Low,Low,7
+6,synthetic_dataset_04.xlsx,Trade_Off_Acceptance,False,Low,Moderate,6
+6,synthetic_dataset_04.xlsx,Trade_Off_Acceptance,False,Moderate,High,5
+6,synthetic_dataset_04.xlsx,Trade_Off_Acceptance,False,Moderate,Low,8
+6,synthetic_dataset_04.xlsx,Trade_Off_Acceptance,False,Moderate,Moderate,7
+7,Data Privacy form.xlsx,11.  Have you ever experienced a data breach or identity theft?,False,Reported incident,Reported incident,53
+7,Data Privacy form.xlsx,11.  Have you ever experienced a data breach or identity theft?,False,Reported incident,Secured (no incident reported),94
+7,Data Privacy form.xlsx,11.  Have you ever experienced a data breach or identity theft?,False,Secured (no incident reported),Reported incident,53
+7,Data Privacy form.xlsx,11.  Have you ever experienced a data breach or identity theft?,False,Secured (no incident reported),Secured (no incident reported),106
+8,responses_english (1).xlsx,S2Q16) Have you ever been a victim of online scams or had any of your accounts hacked through purely digital means? (This does not take into account access due to theft of electronic devices and physical intrusions.),False,Reported incident,Reported incident,3
+8,responses_english (1).xlsx,S2Q16) Have you ever been a victim of online scams or had any of your accounts hacked through purely digital means? (This does not take into account access due to theft of electronic devices and physical intrusions.),False,Reported incident,Secured (no incident reported),17
+8,responses_english (1).xlsx,S2Q16) Have you ever been a victim of online scams or had any of your accounts hacked through purely digital means? (This does not take into account access due to theft of electronic devices and physical intrusions.),False,Secured (no incident reported),Reported incident,5
+8,responses_english (1).xlsx,S2Q16) Have you ever been a victim of online scams or had any of your accounts hacked through purely digital means? (This does not take into account access due to theft of electronic devices and physical intrusions.),False,Secured (no incident reported),Secured (no incident reported),35
+9,synthetic_dataset_01.xlsx,edu_incident_past_12_months,True,Reported incident,Reported incident,2
+9,synthetic_dataset_01.xlsx,edu_incident_past_12_months,True,Reported incident,Secured (no incident reported),34
+9,synthetic_dataset_01.xlsx,edu_incident_past_12_months,True,Secured (no incident reported),Reported incident,14
+9,synthetic_dataset_01.xlsx,edu_incident_past_12_months,True,Secured (no incident reported),Secured (no incident reported),100
+10,synthetic_dataset_02.xlsx,edu_incident_past_12_months,True,Reported incident,Reported incident,3
+10,synthetic_dataset_02.xlsx,edu_incident_past_12_months,True,Reported incident,Secured (no incident reported),27
+10,synthetic_dataset_02.xlsx,edu_incident_past_12_months,True,Secured (no incident reported),Reported incident,11
+10,synthetic_dataset_02.xlsx,edu_incident_past_12_months,True,Secured (no incident reported),Secured (no incident reported),109
+11,synthetic_dataset_03.xlsx,edu_incident_past_12_months,True,Reported incident,Reported incident,7
+11,synthetic_dataset_03.xlsx,edu_incident_past_12_months,True,Reported incident,Secured (no incident reported),31
+11,synthetic_dataset_03.xlsx,edu_incident_past_12_months,True,Secured (no incident reported),Reported incident,3
+11,synthetic_dataset_03.xlsx,edu_incident_past_12_months,True,Secured (no incident reported),Secured (no incident reported),109
+12,synthetic_dataset_04.xlsx,edu_incident_past_12_months,True,Reported incident,Reported incident,3
+12,synthetic_dataset_04.xlsx,edu_incident_past_12_months,True,Reported incident,Secured (no incident reported),32
+12,synthetic_dataset_04.xlsx,edu_incident_past_12_months,True,Secured (no incident reported),Reported incident,9
+12,synthetic_dataset_04.xlsx,edu_incident_past_12_months,True,Secured (no incident reported),Secured (no incident reported),106

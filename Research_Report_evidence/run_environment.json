@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "collected_at_utc": "2026-12-05T09:02:52.605971+00:00",
+  "scope": "Calling process and current host at collection time; not historical-run verification.",
+  "interpreter": {
+    "executable": "C:\\Users\\kojou\\Downloads\\Random_Forest_Enhanced_6_Datasets\\Random_Forest_Enhanced_6_Datasets\\.venv\\Scripts\\python.exe",
+    "version": "3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]",
+    "version_short": "3.15.2",
+    "implementation": "CPython",
+    "pointer_bits": 64,
+    "prefix": "C:\\Users\\kojou\\Downloads\\Random_Forest_Enhanced_6_Datasets\\Random_Forest_Enhanced_6_Datasets\\.venv",
+    "base_prefix": "C:\\Users\\kojou\\AppData\\Local\\Python\\pythoncore-3.15-64",
+    "is_virtual_environment": true
+  },
+  "platform": {
+    "system": "Windows",
+    "release": "11",
+    "version": "10.0.26300",
+    "machine": "AMD64",
+    "description": "Windows-11-10.0.26300-SP0"
+  },
+  "hardware": {
+    "logical_processors": 12,
+    "processor_description": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+    "source": "platform/os; psutil where available",
+    "physical_cores": 6,
+    "os_visible_memory_bytes": 16438312960,
+    "reported_frequency_mhz": {
+      "current": 2640.0,
+      "minimum": 0.0,
+      "maximum": 3301.0,
+      "qualification": "OS-reported frequency at capture; not a verified base clock."
+    },
+    "windows_cim": {
+      "status": "unavailable",
+      "reason": "CalledProcessError: hardware query unavailable."
+    }
+  },
+  "packages": {
+    "numpy": {
+      "version": "2.5.5",
+      "status": "installed"
+    },
+    "pandas": {
+      "version": "3.1.1",
+      "status": "installed"
+    },
+    "scikit-learn": {
+      "version": "1.9.1",
+      "status": "installed"
+    },
+    "imbalanced-learn": {
+      "version": "0.14.2",
+      "status": "installed"
+    },
+    "shap": {
+      "version": "0.54.1",
+      "status": "installed"
+    },
+    "matplotlib": {
+      "version": "3.11.2",
+      "status": "installed"
+    },
+    "psutil": {
+      "version": "7.2.2",
+      "status": "installed"
+    },
+    "scipy": {
+      "version": "1.18.1",
+      "status": "installed"
+    },
+    "joblib": {
+      "version": "1.6.0",
+      "status": "installed"
+    },
+    "openpyxl": {
+      "version": "3.1.5",
+      "status": "installed"
+    },
+    "threadpoolctl": {
+      "version": "3.8.0",
+      "status": "installed"
+    },
+    "cloudpickle": {
+      "version": "3.1.3",
+      "status": "installed"
+    },
+    "tqdm": {
+      "version": "4.70.1",
+      "status": "installed"
+    },
+    "pillow": {
+      "version": "13.0.0",
+      "status": "installed"
+    }
+  },
+  "provenance": {
+    "source_sha256": {
+      "research_context.py": "0b3776b4e581bb5113ba5647646dc8c970c80175963c84ca67339b944e126761",
+      "SYNTHETIC_DATA_NOTES.txt": "5ef1af7bbd1b2bf065df7273dec035991ae12111404271d40a750aee5ac97ee8",
+      "requirements.txt": "200575fa690e951b1a2fab18d629822f019882387e11846003fbfa240ea5f626",
+      "random_forest_smote_shap_security_recall_advanced.py": "f6c6790423e6d83006fc40c4edc707561f13f6d8c90782c07994414a401c705b",
+      "rf_optimization.py": "d9c32053667ecdb6c834c42beb4d67c8f51eec70b61983f796072b3d9d0755ce"
+    },
+    "historical_run_environment": "Unverified: present files do not establish which interpreter/hardware generated previous thesis results.",
+    "reported_laptop": {
+      "manufacturer": "Acer",
+      "model": "Nitro ANV15-41",
+      "processor": "AMD Ryzen 5 6600H",
+      "reported_ram_gb": 32,
+      "earlier_screenshot_ram_approximately_gb": 16,
+      "graphics": "NVIDIA GeForce RTX 3050",
+      "storage": "1 TB NVMe PCIe 4.0 SSD",
+      "status": "Reported in prior thesis discussion; not independently established for past runs."
+    },
+    "python_context": "The project interpreter was directly checked as Python 3.15.2 during preparation of this research package; pyvenv.cfg also records 3.15.2. The calling process for this execution is recorded above. README and requirements header state workflow testing with Python 3.12.14. These current checks do not establish the interpreter for earlier thesis results."
+  },
+  "synthetic_generation_audit": {
+    "method": "SHA-256 of UTF-8 seed|synthetic_id|field_name, first64bits >>11 divided by2^53",
+    "questionnaire_protocol": "education_incident_v1",
+    "records": [
+      {
+        "dataset": "synthetic_dataset_01.xlsx",
+        "legacy_seed_reported": 2026112001,
+        "questionnaire_seed": 2026112101,
+        "status": "verified",
+        "rows": 500,
+        "checked_fields": 5500,
+        "mismatch_count": 0,
+        "metadata_matches": true,
+        "incident_yes": 119,
+        "incident_no": 381,
+        "input_sha256": "c050ad2e0d05a9e4fb3630e8077d09b0464a9d54c3d5b2d98c41616cc38014bf"
+      },
+      {
+        "dataset": "synthetic_dataset_02.xlsx",
+        "legacy_seed_reported": 2026112002,
+        "questionnaire_seed": 2026112102,
+        "status": "verified",
+        "rows": 500,
+        "checked_fields": 5500,
+        "mismatch_count": 0,
+        "metadata_matches": true,
+        "incident_yes": 100,
+        "incident_no": 400,
+        "input_sha256": "6aebcffe703e7345d7f21ff033318cb97d4ae470db210d34740bf679397fef0c"
+      },
+      {
+        "dataset": "synthetic_dataset_03.xlsx",
+        "legacy_seed_reported": 2026112003,
+        "questionnaire_seed": 2026112103,
+        "status": "verified",
+        "rows": 500,
+        "checked_fields": 5500,
+        "mismatch_count": 0,
+        "metadata_matches": true,
+        "incident_yes": 128,
+        "incident_no": 372,
+        "input_sha256": "888538420490f060d68b0f0c864f2635f7396f1a98590c556ed9c5cb9c456243"
+      },
+      {
+        "dataset": "synthetic_dataset_04.xlsx",
+        "legacy_seed_reported": 2026112004,
+        "questionnaire_seed": 2026112104,
+        "status": "verified",
+        "rows": 500,
+        "checked_fields": 5500,
+        "mismatch_count": 0,
+        "metadata_matches": true,
+        "incident_yes": 115,
+        "incident_no": 385,
+        "input_sha256": "c2464332b061c23e691e7c8c5bdf7321e20ac15ca4cbbb49f422ca3fc9f7912d"
+      }
+    ],
+    "all_verified": true,
+    "checked_fields": 22000,
+    "legacy_generation_status": "Documented seeds and Chow–Liu procedure only; full legacy generation cannot be independently reproduced from this package because the original India workbook and generation builder are absent.",
+    "scope": "Reconstructs only eleven appended simulated response fields per record. It does not validate legacy source fidelity or real-world predictive validity."
+  }
+}
