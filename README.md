@@ -68,6 +68,6 @@ screenshot described as approximately 16 GB; this is explicitly flagged.
 Complete legacy synthetic generation cannot be reproduced from this package
 because the original generator and India source workbook are absent.
 
-The repository contains survey files and local execution details and is private.
+The repository is public and contains survey files and local execution details.
 No open-source license or public-data licensing claim is added. The thesis DOCX
 was not available and is not included.
